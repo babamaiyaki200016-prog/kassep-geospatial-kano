@@ -1,0 +1,7 @@
+Analysis of Variance Table
+
+Model 1: mmr ~ depr + pop_dens + dist_km
+Model 2: mmr ~ depr + pop_dens + dist_km + share_prospective
+  Res.Df    RSS Df Sum of Sq      F Pr(>F)
+1     20 1361.9                           
+2     19 1361.5  1   0.38853 0.0054 0.9421
